@@ -8,6 +8,7 @@ from textual.widgets import Footer, Header
 
 from devdash.widgets.clock import ClockWidget
 from devdash.widgets.system import SystemStats
+from devdash.widgets.weather import WeatherWidget
 
 
 class DevDash(App):
@@ -35,7 +36,11 @@ class DevDash(App):
         column-span: 1;
     }
 
-    #placeholder-1, #placeholder-2 {
+    #weather {
+        column-span: 1;
+    }
+
+    #placeholder-1 {
         column-span: 1;
     }
     """
@@ -50,8 +55,8 @@ class DevDash(App):
         yield Header()
         yield ClockWidget(id="clock", classes="widget-box")
         yield SystemStats(id="system", classes="widget-box")
+        yield WeatherWidget(id="weather", classes="widget-box")
         yield Container(id="placeholder-1", classes="widget-box")
-        yield Container(id="placeholder-2", classes="widget-box")
         yield Footer()
 
     def action_refresh(self) -> None:
