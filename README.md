@@ -9,6 +9,7 @@
 
 - ⚡ Real-time system stats (CPU, memory, disk)
 - 🕐 Clock with system uptime
+- 🌤️ Weather widget (auto-detects location)
 - 🎨 Beautiful TUI powered by Textual
 
 ## 🚀 Installation
